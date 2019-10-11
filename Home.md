@@ -8,3 +8,5 @@ https://cloud.google.com/blog/products/gcp/api-design-which-version-of-versionin
 
 
 https://www.baeldung.com/rest-versioning
+
+https://restfulapi.net/versioning/
